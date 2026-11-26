@@ -1,0 +1,92 @@
+=== /etc ===
+/etc guarda archivos de configuracion del sistema en texto plano.
+total 1556
+-rw-r--r--  1 root     root      3981 May  6  2025 adduser.conf
+drwxr-xr-x  3 root     root      4096 May 29  2025 alsa
+drwxr-xr-x  2 root     root     20480 Nov 24 17:41 alternatives
+drwxr-xr-x  8 root     root      4096 May 29  2025 apache2
+drwxr-xr-x  2 root     root      4096 May 29  2025 apparmor
+drwxr-xr-x  9 root     root      4096 May 29  2025 apparmor.d
+drwxr-xr-x  8 root     root      4096 May 29  2025 apt
+drwxr-xr-x  2 root     root      4096 May 29  2025 arp-scan
+drwxr-xr-x  3 root     root      4096 May 29  2025 avahi
+-rw-r--r--  1 root     root      1997 May 19  2025 bash.bashrc
+-rw-r--r--  1 root     root        45 Jan 11  2025 bash_completion
+drwxr-xr-x  2 root     root      4096 Nov 24 17:42 bash_completion.d
+-rw-r--r--  1 root     root       367 Mar 14  2025 bindresvport.blacklist
+drwxr-xr-x  2 root     root      4096 Apr  7  2025 binfmt.d
+drwxr-xr-x  2 root     root      4096 May 29  2025 bluetooth
+drwxr-xr-x  3 root     root      4096 May 29  2025 ca-certificates
+-rw-r--r--  1 root     root      6422 May 29  2025 ca-certificates.conf
+drwxr-s---  2 root     dip       4096 May 29  2025 chatscripts
+drwxr-xr-x  2 root     root      4096 May 29  2025 chromium
+ --------------------------------------------------
+
+=== /var ===
+/var guarda datos que cambian: registros, colas y caches.
+total 40K
+drwxr-xr-x  2 root root 4.0K Nov 25 16:28 backups
+drwxr-xr-x 19 root root 4.0K Aug 27  2025 cache
+drwxr-xr-x 75 root root 4.0K Aug 27  2025 lib
+drwxr-xr-x  2 root root 4.0K May 15  2025 local
+lrwxrwxrwx  1 root root    9 May 29  2025 lock -> /run/lock
+drwxr-xr-x 20 root root 4.0K Nov 26 09:01 log
+drwxrwsr-x  2 root mail 4.0K May 29  2025 mail
+drwxr-xr-x  2 root root 4.0K May 29  2025 opt
+lrwxrwxrwx  1 root root    4 May 29  2025 run -> /run
+drwxr-xr-x  3 root root 4.0K May 29  2025 spool
+drwxrwxrwt  8 root root 4.0K Nov 26 10:39 tmp
+drwxr-xr-x  3 root root 4.0K May 29  2025 www
+ --------------------------------------------------
+
+=== /home ===
+/home contiene un subdirectorio por usuario con sus archivos personales.
+total 8
+drwx------ 21 ccordova ccordova 4096 Nov 26 10:53 ccordova
+drwx------ 18 kali     kali     4096 Nov 25 20:40 kali
+ --------------------------------------------------
+
+=== /bin ===
+/bin contiene programas esenciales disponibles para todo usuario.
+lrwxrwxrwx 1 root root 7 May 15  2025 /bin -> usr/bin
+ --------------------------------------------------
+
+=== /tmp ===
+/tmp contiene archivos temporales que se vacian al reiniciar.
+total 0
+-rw------- 1 kali     kali      0 Nov 25 20:39 config-err-Llnx3K
+-rw------- 1 ccordova ccordova  0 Nov 25 20:41 config-err-TT8kTz
+drwx------ 2 ccordova ccordova 60 Nov 25 20:41 ssh-7pXGFJOnhK0W
+drwx------ 3 root     root     60 Nov 25 20:39 systemd-private-48336190808f4adc8c6587ef3f226a6c-colord.service-x1RJTs
+drwx------ 3 root     root     60 Nov 25 20:39 systemd-private-48336190808f4adc8c6587ef3f226a6c-haveged.service-G3K8V0
+drwx------ 3 root     root     60 Nov 25 20:39 systemd-private-48336190808f4adc8c6587ef3f226a6c-ModemManager.service-n7q5rp
+drwx------ 3 root     root     60 Nov 25 20:39 systemd-private-48336190808f4adc8c6587ef3f226a6c-polkit.service-aEaZu4
+drwx------ 3 root     root     60 Nov 25 20:39 systemd-private-48336190808f4adc8c6587ef3f226a6c-systemd-logind.service-EgoJ3O
+drwx------ 3 root     root     60 Nov 25 20:39 systemd-private-48336190808f4adc8c6587ef3f226a6c-upower.service-f863J9
+ --------------------------------------------------
+
+=== /proc ===
+/proc es un sistema virtual: el kernel genera su contenido al leerlo.
+total 0
+dr-xr-xr-x  9 root       root                     0 Nov 25 20:38 1
+dr-xr-xr-x  9 kali       kali                     0 Nov 25 20:39 1020
+dr-xr-xr-x  9 kali       kali                     0 Nov 25 20:39 1027
+dr-xr-xr-x  9 kali       kali                     0 Nov 25 20:39 1061
+dr-xr-xr-x  9 kali       kali                     0 Nov 25 20:39 1067
+dr-xr-xr-x  9 root       root                     0 Nov 26 10:50 108880
+dr-xr-xr-x  9 root       root                     0 Nov 26 10:50 109842
+dr-xr-xr-x  9 kali       kali                     0 Nov 25 20:39 1102
+dr-xr-xr-x  9 root       root                     0 Nov 26 10:56 111417
+dr-xr-xr-x  9 ccordova   ccordova                 0 Nov 26 10:53 111506
+dr-xr-xr-x  9 ccordova   ccordova                 0 Nov 26 10:56 111512
+dr-xr-xr-x  9 ccordova   ccordova                 0 Nov 26 10:56 112930
+dr-xr-xr-x  9 ccordova   ccordova                 0 Nov 26 10:56 112940
+dr-xr-xr-x  9 ccordova   ccordova                 0 Nov 26 10:56 112941
+dr-xr-xr-x  9 kali       kali                     0 Nov 25 20:39 1163
+dr-xr-xr-x  9 kali       kali                     0 Nov 25 20:39 1171
+dr-xr-xr-x  9 colord     colord                   0 Nov 25 20:39 1179
+dr-xr-xr-x  9 root       root                     0 Nov 25 20:39 1191
+dr-xr-xr-x  9 root       root                     0 Nov 25 20:39 12
+ --------------------------------------------------
+
+Exploracion completada.
