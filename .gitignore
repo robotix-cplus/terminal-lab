@@ -12,3 +12,4 @@ respaldos/
 respaldo-*.tar.gz
 # Credenciales
 .env
+trabajo/
