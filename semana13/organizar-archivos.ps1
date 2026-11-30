@@ -21,6 +21,7 @@ $Dest   = Join-Path $Base "organized"
 
 # Se parte de cero en cada ejecucion: asi el resultado siempre es el mismo
 if (Test-Path $Mezcla) { Remove-Item $Mezcla -Recurse -Force }
+if (Test-Path $Dest)   { Remove-Item $Dest -Recurse -Force }
 New-Item -ItemType Directory -Path $Mezcla | Out-Null
 
 1..10 | ForEach-Object {
@@ -52,4 +53,16 @@ Get-ChildItem $Mezcla -File | Group-Object Extension | ForEach-Object {
     if ($PSCmdlet.ShouldProcess("$($_.Count) archivo(s) $ext", "Mover a $destino")) {
         $_.Group | Move-Item -Destination $destino
     }
+}
+
+# Resumen por categoria
+if ($PSCmdlet.ShouldProcess("resumen.csv", "Exportar resumen")) {
+    $resumen = Get-ChildItem $Dest -Directory | Select-Object `
+        @{ Name = 'Categoria'; Expression = { $_.Name } },
+        @{ Name = 'Cantidad'; Expression = { (Get-ChildItem $_.FullName -File | Measure-Object).Count } },
+        @{ Name = 'Bytes'; Expression = { (Get-ChildItem $_.FullName -File | Measure-Object Length -Sum).Sum } }
+
+    $resumen | Export-Csv -Path (Join-Path $Base "resumen.csv") -NoTypeInformation
+    $resumen | Format-Table -AutoSize | Out-String | Write-Output
+    Write-Output "Resumen escrito en resumen.csv"
 }
