@@ -1,0 +1,43 @@
+=== Monitor de procesos ===
+Usuario: ccordova
+Fecha: Mon Nov 30 09:35:06 AM EST 2026
+
+=== Procesos del usuario ordenados por %CPU ===
+    PID STAT %CPU %MEM COMMAND
+   1066 Sl    0.1  6.2 xfwm4
+   1437 Sl    0.1  3.1 qterminal
+   1132 Sl    0.1  2.5 wrapper-2.0
+   1134 Sl    0.1  1.4 wrapper-2.0
+   1124 Sl    0.0  4.1 xfdesktop
+   1006 Sl    0.0  0.1 VBoxClient
+   1110 Sl    0.0  2.9 xfce4-panel
+    921 Ssl   0.0  1.7 xfce4-session
+    997 Sl    0.0  0.1 VBoxClient
+   1172 Sl    0.0  2.8 blueman-applet
+   1196 Sl    0.0  1.6 xfce4-screensav
+   1128 Sl    0.0  2.1 wrapper-2.0
+   1103 Sl    0.0  1.3 xfsettingsd
+   1200 S     0.0  2.0 applet.py
+   1098 Sl    0.0  0.1 VBoxClient
+   1223 Sl    0.0  2.1 nm-applet
+    892 Ss    0.0  0.2 dbus-daemon
+   1209 Ssl   0.0  0.9 xfce4-notifyd
+   1135 Sl    0.0  1.9 wrapper-2.0
+
+=== Proceso de mayor consumo ===
+   1066 xfwm4            0.1
+
+=== Conteo por estado ===
+      1 R
+     68 S
+
+=== Proceso de prueba ===
+Proceso de prueba lanzado con PID=12670
+    PID STAT CMD
+  12670 S+   sleep 60
+[1]+ 12670 Running                 sleep 60 &
+
+=== Terminacion en dos etapas ===
+Termino correctamente con SIGTERM
+
+Monitoreo completado.
