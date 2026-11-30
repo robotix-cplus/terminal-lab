@@ -1,0 +1,138 @@
+Exploracion del sistema - PowerShell
+
+=== /etc ===
+/etc guarda la configuracion del sistema en texto plano.
+
+Name              Length LastWriteTime
+----              ------ -------------
+alsa                     5/29/2025 3:07:36 PM
+alternatives             11/24/2026 5:41:28 PM
+apache2                  5/29/2025 3:23:17 PM
+apparmor                 5/29/2025 5:24:01 PM
+apparmor.d               5/29/2025 5:24:01 PM
+apt                      5/29/2025 3:02:39 PM
+arp-scan                 5/29/2025 3:19:06 PM
+avahi                    5/29/2025 3:09:09 PM
+bash_completion.d        11/24/2026 5:42:47 PM
+binfmt.d                 4/7/2025 1:39:22 PM
+
+
+--------------------------------------------------
+
+=== /var ===
+/var guarda datos que cambian: registros, colas y caches.
+
+Name    Length LastWriteTime
+----    ------ -------------
+backups        11/25/2026 4:28:58 PM
+cache          8/27/2025 10:31:27 AM
+lib            8/27/2025 10:31:29 AM
+local          5/15/2025 9:57:05 PM
+lock           5/29/2025 3:02:40 PM
+log            11/30/2026 10:38:09 AM
+mail           5/29/2025 3:02:40 PM
+opt            5/29/2025 3:02:40 PM
+run            5/29/2025 3:02:40 PM
+spool          5/29/2025 3:03:20 PM
+
+
+--------------------------------------------------
+
+=== /home ===
+/home contiene un subdirectorio por usuario.
+
+Name     Length LastWriteTime
+----     ------ -------------
+ccordova        11/30/2026 9:39:17 AM
+kali            11/25/2026 8:40:55 PM
+
+
+--------------------------------------------------
+
+=== /bin ===
+/bin contiene los programas esenciales del sistema.
+
+Name           Length LastWriteTime
+----           ------ -------------
+X11                   1/24/2025 4:02:23 AM
+[              55720  4/20/2025 1:39:09 PM
+1password2john 31     9/17/2024 9:56:23 PM
+2to3-2.7       96     8/1/2022 2:23:55 AM
+411toppm       14568  4/12/2025 5:24:58 AM
+7z             38     3/1/2025 8:06:59 AM
+7z2john        24     9/17/2024 9:56:23 PM
+7za            39     3/1/2025 8:06:59 AM
+7zr            39     3/1/2025 8:06:59 AM
+aa-enabled     18672  4/10/2025 11:06:25 AM
+
+
+--------------------------------------------------
+
+=== /tmp ===
+/tmp contiene archivos temporales que se borran al reiniciar.
+
+Name                                                                           Length LastWriteTime
+----                                                                           ------ -------------
+ssh-zh6RcwL1XLbI                                                                      11/30/2026 9:…
+systemd-private-946d5438710b4da686f387ef1a408d54-colord.service-ZOExBK                11/30/2026 9:…
+systemd-private-946d5438710b4da686f387ef1a408d54-haveged.service-SclR6Q               11/30/2026 9:…
+systemd-private-946d5438710b4da686f387ef1a408d54-ModemManager.service-PZ0PKh          11/30/2026 9:…
+systemd-private-946d5438710b4da686f387ef1a408d54-polkit.service-npvqKP                11/30/2026 9:…
+systemd-private-946d5438710b4da686f387ef1a408d54-systemd-logind.service-Mkz4h0        11/30/2026 9:…
+systemd-private-946d5438710b4da686f387ef1a408d54-upower.service-IR7c2w                11/30/2026 9:…
+clr-debug-pipe-28801-338351-in                                                 0      11/30/2026 10…
+clr-debug-pipe-28801-338351-out                                                0      11/30/2026 10…
+config-err-fzqS4J                                                              0      11/30/2026 9:…
+
+
+--------------------------------------------------
+
+=== /proc ===
+/proc es virtual: el kernel genera su contenido al leerlo.
+
+Name Length LastWriteTime
+---- ------ -------------
+1           11/30/2026 9:11:20 AM
+1004        11/30/2026 9:19:20 AM
+1006        11/30/2026 9:12:15 AM
+1029        11/30/2026 9:12:15 AM
+1036        11/30/2026 9:12:15 AM
+1046        11/30/2026 9:12:15 AM
+1054        11/30/2026 9:19:20 AM
+1063        11/30/2026 9:12:15 AM
+1066        11/30/2026 9:12:15 AM
+1070        11/30/2026 9:12:15 AM
+
+
+--------------------------------------------------
+
+=== Descubrimiento ===
+Cmdlets con el sustantivo Item:
+
+Name        Source
+----        ------
+Clear-Item  Microsoft.PowerShell.Management
+Copy-Item   Microsoft.PowerShell.Management
+Get-Item    Microsoft.PowerShell.Management
+Invoke-Item Microsoft.PowerShell.Management
+Move-Item   Microsoft.PowerShell.Management
+New-Item    Microsoft.PowerShell.Management
+Remove-Item Microsoft.PowerShell.Management
+Rename-Item Microsoft.PowerShell.Management
+Set-Item    Microsoft.PowerShell.Management
+
+
+Sintesis de la ayuda de Get-ChildItem:
+
+Name     : Get-ChildItem
+Synopsis : 
+           Get-ChildItem [[-Path] <string[]>] [[-Filter] <string>] [-Include <string[]>] [-Exclude <string[]>] [-Recurse] [-Depth <uint>] [-Force] [-Name] [-Attributes <FlagsExpression[FileAttributes]>] [-FollowSymlink] [-Directory] [-File] [-Hidden] [-ReadOnly] [-System] [<CommonParameters>]
+           
+           Get-ChildItem [[-Filter] <string>] -LiteralPath <string[]> [-Include <string[]>] [-Exclude <string[]>] [-Recurse] [-Depth <uint>] [-Force] [-Name] [-Attributes <FlagsExpression[FileAttributes]>] [-FollowSymlink] [-Directory] [-File] [-Hidden] [-ReadOnly] [-System] [<CommonParameters>]
+           
+
+
+Cantidad de elementos en /etc:
+289
+
+Exploracion completada.
